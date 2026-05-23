@@ -1,0 +1,215 @@
+/* Reset basic margins */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Helper class to toggle views */
+.hidden {
+  display: none !important;
+}
+
+/* Navbar Style */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: #0597f8;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0; 
+  z-index: 1000;
+}
+
+.navbar-text {
+  color: black;
+  margin: 0;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Home Page Layout */
+.home-container {
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 60px); 
+  margin-top: 60px; 
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 40px; 
+}
+
+.profile-image {
+  width: 15rem;
+  height: 15rem;
+  border: 3px solid black;
+  border-radius: 30%;
+  object-fit: cover;
+}
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+}
+
+.profile-name {
+  margin: 0; 
+  font-size: 32px;
+}
+
+/* Updated styling for the clickable email link on page 1 */
+.profile-email-link {
+  margin: 5px 0 20px 0;
+  font-size: 18px;
+  color: #0597f8; /* Colored link so users know it can be clicked */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.profile-email-link:hover {
+  color: #005582; /* Darker color on hover */
+  text-decoration: underline;
+}
+
+.button-style {
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #000;
+  background-color: #05aaf7;
+  transition: transform 0.1s ease;
+}
+
+.button-style:active {
+  transform: scale(0.95);
+}
+
+/* About / Sidebar Page Layout */
+.sidebar-page-container {
+  display: flex;
+  margin-top: 60px; 
+  height: calc(100vh - 60px);
+  width: 100%;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #f4f4f4;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  border-right: 2px solid #ddd;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.back-button-style {
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: #05aaf7;
+  align-self: flex-start;
+  margin-bottom: 10px;
+}
+
+.sidebar-divider {
+  width: 100%; 
+  border: 0;
+  border-top: 1px solid #ddd; 
+  margin: 0 0 10px 0;
+}
+
+.sidebar-item {
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.sidebar-item:hover {
+  color: #0597f8;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  font-size: 24px;
+}
+
+/* Dynamic Text Styles */
+.content-text {
+  font-size: 18px; 
+  line-height: 1.6; 
+  color: #333; 
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+.content-subheading {
+  font-size: 20px;
+  color: #555;
+  margin: 20px 0 0 0;
+}
+
+/* Container to arrange social links neatly */
+.social-links-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  max-width: 250px;
+}
+
+/* Shared Button Styles */
+.social-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.social-btn:active {
+  transform: scale(0.98);
+}
+
+/* Platform Specific Button Colors */
+.linkedin-btn {
+  background-color: #0077b5;
+}
+.linkedin-btn:hover {
+  background-color: #005582;
+}
+
+.email-btn {
+  background-color: #ea4335;
+}
+.email-btn:hover {
+  background-color: #c5221f;
+}
+
+.github-btn {
+  background-color: #24292e;
+}
+.github-btn:hover {
+  background-color: #171a1d;
+}

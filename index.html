@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gokul Raj Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h3 class="navbar-text">Welcome to my portfolio</h3>
+  </div>
+
+  <div id="homePage" class="home-container">
+    <div class="profile-card">
+      <img src="image.pn.jpeg" class="profile-image" alt="profile">
+      
+      <div class="text-container">
+        <h1 class="profile-name">I am, Gokul Raj</h1>
+        
+        <a href="mailto:gokulrajgokul896@gmail.com" class="profile-email-link">
+          gokulrajgokul896@gmail.com
+        </a>
+        
+        <button id="clickMeBtn" class="button-style">Click me</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="aboutPage" class="sidebar-page-container hidden">
+    <div class="sidebar">
+      <button id="backBtn" class="back-button-style">Back</button>
+      <hr class="sidebar-divider">
+      
+      <div id="aboutMeTab" class="sidebar-item">About me</div>
+      <div id="skillTab" class="sidebar-item">Skill</div>
+      <div id="projectTab" class="sidebar-item">Project</div>
+      <div id="educationTab" class="sidebar-item">Education</div>
+      <div id="socialLinkTab" class="sidebar-item">Social Link</div>
+    </div>
+
+    <div class="main-content">
+      <div id="contentBody">
+        <h2>Welcome to the details page!</h2>
+        <p>Select an option from the left sidebar to view details.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const homePage = document.getElementById('homePage');
+    const aboutPage = document.getElementById('aboutPage');
+    const clickMeBtn = document.getElementById('clickMeBtn');
+    const backBtn = document.getElementById('backBtn');
+    const contentBody = document.getElementById('contentBody');
+
+    // Sidebar Tabs
+    const aboutMeTab = document.getElementById('aboutMeTab');
+    const skillTab = document.getElementById('skillTab');
+    const projectTab = document.getElementById('projectTab');
+    const educationTab = document.getElementById('educationTab');
+    const socialLinkTab = document.getElementById('socialLinkTab');
+
+    // Navigation controls
+    clickMeBtn.addEventListener('click', () => {
+      homePage.classList.add('hidden');
+      aboutPage.classList.remove('hidden');
+      resetMainContent(); 
+    });
+
+    backBtn.addEventListener('click', () => {
+      aboutPage.classList.add('hidden');
+      homePage.classList.remove('hidden');
+    });
+
+    function resetMainContent() {
+      contentBody.innerHTML = `
+        <h2>Welcome to the details page!</h2>
+        <p>Select an option from the left sidebar to view details.</p>
+      `;
+    }
+
+    // Dynamic content for "About me"
+    aboutMeTab.addEventListener('click', () => {
+      contentBody.innerHTML = `
+        <h2>About Me</h2>
+        <p class="content-text">
+          I am Gokul Raj, a passionate student and beginner web developer. 
+          I am learning HTML, CSS, JavaScript, and React. I enjoy creating 
+          websites and improving my coding skills. My goal is to become a full stack developer.
+        </p>
+      `;
+    });
+
+    // Dynamic content for "Skill"
+    skillTab.addEventListener('click', () => {
+      contentBody.innerHTML = `
+        <h2>My Skills</h2>
+        <p class="content-text">
+          I have knowledge in HTML, CSS, JavaScript, and React.js for creating simple 
+          and responsive websites. I enjoy learning new technologies and improving my 
+          web development skills. I am passionate about building creative and useful projects.
+        </p>
+      `;
+    });
+
+    // Dynamic content for "Project"
+    projectTab.addEventListener('click', () => {
+      contentBody.innerHTML = `
+        <h2>HR Management System</h2>
+        <h3 class="content-subheading">Description:</h3>
+        <p class="content-text">
+          The HR Management System is a web-based project developed to manage employee information 
+          and attendance efficiently. It helps to store employee details, track attendance, and 
+          organize HR-related activities in a simple and effective manner. This project improved 
+          my skills in web development and problem-solving.
+        </p>
+      `;
+    });
+
+    // Dynamic content for "Education"
+    educationTab.addEventListener('click', () => {
+      contentBody.innerHTML = `
+        <h2>Education</h2>
+        <p class="content-text">
+          I completed my Higher Secondary Education (12th standard) successfully. 
+          Currently, I am pursuing a Bachelor of Science in Computer Science (B.Sc Computer Science). 
+          I am improving my knowledge in programming, web development, and computer technologies 
+          to build my skills and career in the IT field.
+        </p>
+      `;
+    });
+
+    // Dynamic content for "Social Link"
+    socialLinkTab.addEventListener('click', () => {
+      contentBody.innerHTML = `
+        <h2>Contact & Social Links</h2>
+        <p class="content-text">Feel free to reach out or connect with me through any of the platforms below:</p>
+        
+        <div class="social-links-container">
+          <a href="https://www.linkedin.com/in/gokul-raj-7a242140a?utm_source=share_via&utm_content=profile&utm_medium=member_android" 
+             target="_blank" 
+             class="social-btn linkedin-btn">
+             LinkedIn Profile
+          </a>
+
+          <a href="mailto:gokulrajgokul896@gmail.com" class="social-btn email-btn">
+             Email Me
+          </a>
+
+          <a href="https://github.com/account" target="_blank" class="social-btn github-btn">
+             GitHub Profile
+          </a>
+        </div>
+      `;
+    });
+  </script>
+</body>
+</html>
